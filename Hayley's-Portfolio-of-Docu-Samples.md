@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Title 1](#Title-of-my-document)
+2. [Title 2](#Sub-title)
+
 # Title of my document
 ## Sub-title
 Here is my documentation.
@@ -6,3 +10,5 @@ Here is my documentation.
  --- | --- | --- | --- 
 
 ![This is a flower](https://github.com/HayleyJCorbett/user-assistance-hayley/blob/main/Flower.jpeg)
+
+[hayleyjcorbett@gmail.com](mailto:hayleyjcorbett@gmail.com)
